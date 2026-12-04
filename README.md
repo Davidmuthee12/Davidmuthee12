@@ -17,7 +17,7 @@ Passionate Full-Stack Software Developer with experience building scalable web a
 | Project | Description | Tech |
 |---|---|---|
 | [**AI Audio Censor**]([link](https://github.com/Davidmuthee12/AI-Audio-Censor)) | AI powered Audio censor for audio with profanity | Python FastAPI |
-| [**NextGen Bank**]([link](https://github.com/Davidmuthee12/NextGen-Bank)) | A full Stack Banking API | Python Django |
+| [**NextGen Bank**]([link](https://github.com/Davidmuthee12/NextGen-Bank)) | A Fully Featured banking API built with Docker,Django Rest Framework, NGINX, Celery, Redis, RabbitMQ | Python Django |
 | [**Ride Sharing**]([link](https://github.com/Davidmuthee12/ride-sharing)) | A ride sharing distributed system where riders and customers can book ride with real time tracking | Golang |
 
 ## 📫 Let's Connect
