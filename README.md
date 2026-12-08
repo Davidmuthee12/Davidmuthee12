@@ -6,10 +6,10 @@ Passionate Full-Stack Software Developer with experience building scalable web a
 
 ## 🛠️ Tech Stack
 
-- **Languages:** Golang, Python, TypeScript
+- **Languages:** Golang, Python, TypeScript, PHP
 - **Frontend:** React, Next.js
 - **Backend:** FastAPI, Django, RESTful APIs, Auth (authentication and authorization)
-- **Database:** PostgreSQL, database modeling, migrations, caching
+- **Database:** PostgreSQL, Mysql, SQLite3, Redis
 - **DevOps:** Docker, CI/CD, cloud deployment
 
 ## 🚀 Featured Projects
